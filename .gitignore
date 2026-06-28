@@ -1,0 +1,16 @@
+# Python virtual environment
+.venv/
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+# Environment variables
+.env
+# IDE / editor files
+.idea/
+.vscode/
+# OS files
+.DS_Store
+# Logs
+log.md
+# Temporary files
+*.tmp
